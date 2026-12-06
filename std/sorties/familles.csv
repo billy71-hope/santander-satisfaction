@@ -1,0 +1,5 @@
+etape,famille,modele,mise_a_l_echelle,nb_variables,auc_controle,duree_s
+3.7,lineaire,LogisticRegression,True,291,0.7724,22.1
+3.8,arbre,DecisionTreeClassifier,False,291,0.8093,15.2
+3.9,foret,RandomForestClassifier,False,291,0.8143,28.8
+3.10,boosting,HistGradientBoostingClassifier,False,291,0.8291,21.1

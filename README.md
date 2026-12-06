@@ -53,6 +53,16 @@ Si `git push` demande un mot de passe : utiliser `gh auth login` (GitHub CLI) ou
 | `P2_Albert/` | travail de P2 — Albert Hounkpe |
 | `P3_Hope/` | travail de P3 — Hope Silas |
 | `P4_Yoann/` | travail de P4 — Yoann Tossa |
+| `std/` | pipeline `main.py` + `src/`, essais, carnets des séances 2 à 4 par porteur |
+
+## Dossier `std/` : pipeline et travail des séances 2 à 4
+
+Le pipeline exigé par le cours (`python main.py`), les essais et les carnets de chacun sont dans [`std/`](std/README.md) :
+`std/Alvine_P1/`, `std/Albert_P2/`, `std/Hope_P3/`, `std/Yoann_P4/`.
+
+```bash
+cd std && python main.py
+```
 
 ## Livrables
 

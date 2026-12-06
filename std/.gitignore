@@ -1,0 +1,10 @@
+# Tout ce que le code produit reste local...
+sorties/*
+# ...sauf le journal et les tableaux qui prouvent le travail (lus par les carnets)
+!sorties/essais.csv
+!sorties/familles.csv
+!sorties/journal_trous.csv
+!sorties/barre_de_bruit.json
+!sorties/figures/
+__pycache__/
+.ipynb_checkpoints/

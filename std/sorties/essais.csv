@@ -1,0 +1,10 @@
+date,etape,nom,attendu,reference,obtenu,delta,barre,verdict,auteur
+2026-12-06,2.7,reference_boosting_sans_reglage,"battre le plancher (var15) d'au moins 0,05 avec toutes les variables",0.6903,0.8291,0.1388,0.0103,reel,Hope
+2026-12-06,4.1,retirer_var15,"baisse de l'AUC d'environ 0,005 : var15 est la meilleure variable seule (0,70), mais une partie de son information se retrouve dans les soldes",0.8291,0.785,-0.044,0.0103,degrade,Alvine
+2026-12-06,4.2,sans_traitement_sentinelles,"dans le bruit (|delta| < 0,002) : 1 030 cellules touchées sur 18 millions (train), et un arbre isole déjà une valeur extrême",0.8291,0.8292,0.0001,0.0103,dans le bruit,Albert
+2026-12-06,4.3,feuilles_63,"baisse d'environ 0,003 : passer de 31 à 63 feuilles par arbre fait surapprendre sur seulement 1 925 mécontents",0.8291,0.8291,0.0,0.0103,dans le bruit,Hope
+2026-12-06,4.4,feuilles_min_200,"hausse d'environ 0,003 : 200 clients minimum par feuille lissent le bruit d'une cible rare",0.8291,0.832,0.0029,0.0103,dans le bruit,Yoann
+2026-12-06,4.5,famille_foret,"baisse d'environ 0,01 : à préparation égale, la forêt classe moins finement que le boosting sur une cible à 4 %",0.8291,0.8143,-0.0147,0.0103,degrade,Alvine
+2026-12-06,4.6,var3_frequence,"dans le bruit : var3 vaut 2 pour la très grande majorité des clients, son encodage ne change presque rien",0.8291,0.8299,0.0008,0.0103,dans le bruit,Albert
+2026-12-06,4.7,seuil_cout_r10,"le seuil qui minimise le coût (ratio 10) baisse le coût total d'au moins 20 % par rapport au seuil 0,5, qui ne rappelle presque personne | seuil 0.1101, 1399 appels, 263 trouvés",4792.0,3316.0,-1476.0,148.8062,reel,Hope
+2026-12-06,4.8,retirer_quasi_constantes,"dans le bruit : ces colonnes ont la même valeur pour au moins 99,9 % des clients, elles ne séparent presque personne",0.8291,0.8291,0.0,0.0103,dans le bruit,Yoann
